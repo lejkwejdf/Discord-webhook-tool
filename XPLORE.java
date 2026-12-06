@@ -1,3 +1,19 @@
+/*
+ *  XPLORE - Discord Webhook Toolkit
+ *  Version: 2.2
+ *  Language: Java
+ *
+ *  GitHub Repository:
+ *  https://github.com/lejkwejdf/Discord-webhook-tool
+ *
+ *  Source Code:
+ *  https://github.com/lejkwejdf/Discord-webhook-tool/blob/main/XPLORE.java
+ *
+ *  Description:
+ *  A Java-based Discord webhook toolkit featuring
+ *  custom messages, image embeds, rich embeds,
+ *  configurable delivery, and an animated terminal UI.
+ */
 import java.net.URI;
 import java.net.http.HttpClient;
 import java.net.http.HttpRequest;
