@@ -35,7 +35,7 @@ XPLORE features a custom terminal interface with a purple RGB aesthetic, animate
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/XPLORE.git
+git clone https://github.com/lejkwejdf/Discord-webhook-tool.git
 ```
 
 ### 2. Enter the directory
